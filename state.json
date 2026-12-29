@@ -1,16 +1,12 @@
 [
-  "VOZIDLO 1|11. január 2027|08:00",
   "VOZIDLO 1|11. január 2027|09:30",
   "VOZIDLO 1|12. január 2027|08:00",
   "VOZIDLO 1|12. január 2027|09:30",
   "VOZIDLO 1|13. január 2027|08:00",
   "VOZIDLO 1|13. január 2027|09:30",
-  "VOZIDLO 1|13. január 2027|12:30",
-  "VOZIDLO 1|14. január 2027|08:00",
   "VOZIDLO 1|14. január 2027|09:30",
   "VOZIDLO 1|4. január 2027|08:00",
   "VOZIDLO 1|5. január 2027|08:00",
-  "VOZIDLO 1|5. január 2027|12:30",
   "VOZIDLO 1|7. január 2027|06:30",
   "VOZIDLO 2|10. január 2027|07:00",
   "VOZIDLO 2|11. január 2027|07:20",
@@ -51,13 +47,9 @@
   "VOZIDLO 3|5. január 2027|15:40",
   "VOZIDLO 3|8. január 2027|12:30",
   "VOZIDLO 3|8. január 2027|14:05",
-  "VOZIDLO 4|12. január 2027|10:30",
   "VOZIDLO 4|15. január 2027|10:30",
   "VOZIDLO 5|4. január 2027|08:55",
-  "VOZIDLO 5|4. január 2027|12:30",
   "VOZIDLO 5|5. január 2027|08:55",
-  "VOZIDLO 5|7. január 2027|10:30",
-  "VOZIDLO 5|7. január 2027|12:30",
-  "VOZIDLO 5|8. január 2027|08:55",
-  "VOZIDLO 5|8. január 2027|10:30"
+  "VOZIDLO 5|7. január 2027|15:40",
+  "VOZIDLO 5|8. január 2027|08:55"
 ]
